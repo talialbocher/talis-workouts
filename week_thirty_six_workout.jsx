@@ -352,24 +352,24 @@ const VIDEO = {
 const days = [
   {
     label: "Mon", name: "Monday", type: "Lower body strength", tag: "strength",
-    warmup: "3 min — high knees x20, standing hamstring sweep x10 each leg, goblet squat hold (12 lb, 20 sec, relaxed grip), ankle rolls x10 each",
+    warmup: "3 min — high knees x20, standing hamstring sweep x10 each leg, goblet squat hold (12 lb, 20 sec), ankle rolls x10 each",
     warmupItems: ["High knees", "Standing hamstring sweep", "Goblet squat hold", "Ankle rolls"],
-    note: "Hand rule for the whole week (same as last Wednesday and Friday): the right thumb and finger are still healing, so you can hold dumbbells with a relaxed grip, but nothing presses through the hand, thumb or fingers — no push-ups, no hands-on-the-floor poses. If the thumb or finger hurts on any set, use the left hand only or put the dumbbell down. Stop each set with about 2 reps still in the tank. Monday gets its dumbbells back this week, but at the lighter return-week numbers (week 34) rather than the full ones, because the legs spent last week on bodyweight and the hand is still mending. If the thumb or finger gets worse, numbness or tingling appears, or the pain is not improving, please have a doctor look at it.",
+    note: "Stop each set with about 2 reps still in the tank. Your hand is better, so Monday is back to a normal dumbbell session. Last week's legs were bodyweight, so the dumbbells return at last-trained reps (week 31's levels), not above them. Lateral lunge keeps its 2 rounds under the inner-thigh caution. If the hand or anything else objects, drop back to the bodyweight version from last week.",
     exercises: [
-      { name: "Goblet squat – 12 lb", sets: "3 x 6 reps", superset: "A", note: "Back with the dumbbell. Cup the top of the 12 lb dumbbell in both palms at your chest — no tight grip needed, and the right thumb can rest alongside rather than wrapping. Lower for 4 seconds, pause 2 seconds at the bottom, stand up. Chest tall, knees over the toes. If holding it bothers the thumb, go back to last week's bodyweight version (3 x 10, arms crossed)." },
-      { name: "Hip thrust – 12 lb", sets: "3 x 10 reps", superset: "A", note: "Shoulders on a sofa or the bottom stair, 12 lb dumbbell resting across the hips, steadied with the left hand and the right hand just resting on it (no squeezing). Lower for 3 seconds, squeeze at the top, ribs down, drive through the heels. If the right hand cannot steady it comfortably, use the left hand alone or go bodyweight." },
-      { name: "Split squat – 8 lb", sets: "2 x 6 each leg", superset: "B", note: "8 lb dumbbell in the left hand only, right hand on your hip or lightly touching a wall for balance (fingertips, not the thumb). Both feet flat on the floor, one a big step in front of the other, hip-width apart. Lower straight down for 3 seconds until the back knee hovers above the floor, then push through the front heel to stand. Switch the dumbbell side only if the right hand is comfortable holding it." },
-      { name: "Lateral lunge (bodyweight)", sets: "2 x 12 each side", superset: "B", note: "Stays bodyweight this week — one change at a time on Monday. Hands on hips, step wide, sit back into the hip, and push back to centre. Same inner-thigh caution as always — adductor work on the tissue you strained, so keep the range comfortable and stop if anything feels sharp or one-sided." },
-      { name: "Calf raise (single leg)", sets: "2 x 10 each side", note: "Left fingertips on a wall for balance — do not push through the right hand. 5-count descent, full stretch at the bottom." },
+      { name: "Goblet squat – 12 lb", sets: "3 x 8 reps", superset: "A", note: "4 seconds lowering, 2-second pause at the bottom, then stand up. Chest tall, 12 lb held at the chest, knees tracking over the toes." },
+      { name: "Hip thrust – 12 lb", sets: "3 x 10 reps", superset: "A", note: "Shoulders on a sofa or the bottom stair, 12 lb across the hips. Lower for 3 seconds and squeeze for 3 seconds at the top, ribs down, driving through the heels." },
+      { name: "Split squat – 8 lb", sets: "2 x 8 each leg", superset: "B", note: "8 lb in each hand, both feet flat on the floor, one a big step in front of the other, hip-width apart. Lower straight down for 3 seconds until the back knee hovers above the floor, then push through the front heel to stand. Both feet stay put the whole set." },
+      { name: "Lateral lunge – 8 lb", sets: "2 x 10 each side", superset: "B", note: "8 lb held at the chest, step wide, sit back into the hip, push back to centre. Same inner-thigh caution as always — adductor work on the tissue you strained, so keep the range comfortable and stop if anything feels sharp or one-sided." },
+      { name: "Calf raise (single leg)", sets: "2 x 10 each side", note: "Fingertips on a wall for balance, 5-count descent, full stretch at the bottom." },
       { name: "Low-impact skaters (finisher)", sets: "60 sec continuous", note: "60 sec. Land soft, keep it smooth rather than fast." },
     ],
-    cooldown: "3 min — standing hamstring stretch (30 sec each leg, left hand on a chair), calf stretch against a wall (30 sec each leg, using the left hand or forearm), figure-4 hip stretch lying on your back (30 sec each side)",
+    cooldown: "3 min — standing hamstring stretch (30 sec each leg), calf stretch against a wall (30 sec each leg), figure-4 hip stretch (30 sec each side)",
   },
   {
     label: "Tue", name: "Tuesday", type: "Low-impact cardio", tag: "cardio",
     warmup: "2 min — slow walk, arm swings, ankle rolls",
     warmupItems: ["Slow walk", "Arm swings", "Ankle rolls"],
-    note: "Walking is fully fine while the thumb heals — let the right arm swing loosely or keep it relaxed at your side, whichever is more comfortable. Same plan as the week: 20 minutes, with the interval option if you feel good. Swimming stays out this week (it pushes through the hands); cycling is fine if the handlebar grip does not bother the thumb.",
+    note: "Normal effort, unchanged. Walk or cycle, and swimming is back on the menu now that the hand is better. The interval option (4 min easy, then 6 x 1 min brisk / 1 min easy) is there if you feel good.",
     exercises: [
       { name: "Brisk walk or light cycling", sets: "20 min", note: "Walk, or cycle with a loose grip: 4 min easy, then 6 x (1 min brisk + 1 min easy) if you want intervals, otherwise a steady talk-but-slightly-breathless pace. Let the right hand hang relaxed — do not carry anything in it." },
       { name: "Alternatively: dance or swim", sets: "20 min", note: "Dancing is fine if you prefer it; skip the swimming this week, as it needs both hands. Keep the right hand relaxed." },
@@ -378,30 +378,31 @@ const days = [
   },
   {
     label: "Wed", name: "Wednesday", type: "Upper body + core", tag: "strength",
-    warmup: "3 min — slow walk, arm circles, shoulder rolls x10 backward, seated cat-cow x10 (hands resting on your thighs, not pressing)",
-    warmupItems: ["Slow walk", "Arm circles", "Shoulder rolls", "Cat-cow"],
-    note: "Hand rule for Wednesday: the thumb and finger of the right hand are hurt, so you can hold dumbbells with a relaxed grip, but nothing that presses through the hand, thumb or fingers — no push-ups. Stop any exercise where the thumb or finger hurts, and drop to the left hand only for that set. Stop each set with about 2 reps still in the tank. Wednesday is back to two-arm weights with the push-up gone. Overhead press goes first, paired with the row. Same numbers as last Wednesday — no step up until the hand is reported better. If the thumb or finger gets worse, numbness or tingling appears, or the pain is not improving over a few days, please have a doctor look at it.",
+    warmup: "3 min — arm circles, cat-cow x10, band pull-aparts x12, tricep warm-up circles x10",
+    warmupItems: ["Arm circles", "Cat-cow", "Band pull-aparts", "Tricep warm-up circles"],
+    note: "Stop each set with about 2 reps still in the tank. Wednesday is back to its normal structure with one careful addition: the knee push-up returns, at 8 reps, now that the hand is better. It sits in Superset B with the dead bug, not behind a press. Start on your knees with the hands flat, and stop the set if the thumb or finger aches. Overhead press is still first in the session, paired with the row. The press and row stay at last week's numbers.",
     exercises: [
       { name: "Overhead press – 8 lb (tempo)", sets: "3 x 10 reps", superset: "A", note: "Both arms, 8 lb each, still first in the session. 4-count up, 4-count down. Hold the dumbbell with a relaxed grip — if the right thumb or finger hurts, use the left hand only for that set and go lighter on the right. Stop if your back arches or your neck tenses. Drop to 8 reps if the third round is a grind." },
       { name: "Bent-over row – 12 lb", sets: "3 x 12 reps", superset: "A", note: "Both arms, 12 lb each, paired with the overhead press so the shoulders and triceps get a round off between sets. Hinge forward with a flat back, elbows driving toward your hips, no yanking with the lower back. Keep the grip relaxed rather than squeezing hard — if the right thumb or finger hurts, switch to the supported one-arm row with the right forearm on a chair (left arm first, then right with a lighter weight)." },
-      { name: "Dead bug", sets: "2 x 16 each side", superset: "B", note: "Back to 16 per side. Open hands and relaxed fingers (no fists), reach the arms toward the ceiling, lower the opposite arm and leg slowly, and keep the lower back flat — shorten the range before you let it arch." },
-      { name: "Prone T raise", sets: "2 x 10 reps", superset: "B", note: "Lie face down, forehead on a folded towel, arms out in a T with the thumbs pointing up and the hands open and relaxed (no pressing into the floor). Squeeze the shoulder blades together and lift the arms a few centimetres, hold 2 seconds, lower slowly. Small and controlled; skip it if the neck, back or right hand twinges." },
+      { name: "Knee push-up (progressing to full)", sets: "3 x 8 reps", superset: "B", note: "Back after the hand injury, at 8 reps (a step below where it was). Hands flat on the floor under the shoulders, knees down, body in a straight line from head to knees. Knees whenever you need them — the rep still counts. Stop the set if the thumb or finger aches." },
+      { name: "Dead bug", sets: "2 x 16 each side", superset: "B", note: "Reach the arms toward the ceiling, lower the opposite arm and leg slowly, and keep your lower back flat — shorten the range before you let it arch." },
       { name: "Alternating bicep curl – 8 lb", sets: "2 x 12 each arm", superset: "C", note: "Both arms, alternating, 8 lb each, 5-count lowering, full extension at the bottom, no swing from the hips. Easy grip — do not squeeze the handle. Use the left arm only if the right thumb or finger complains." },
       { name: "Overhead tricep extension – 8 lb", sets: "2 x 12 reps", superset: "C", note: "One 8 lb dumbbell held overhead with both hands, elbows pointing forward rather than flared. If holding it with the right thumb or finger hurts, do it one arm at a time with the left hand only. Stop if your back arches. Still the designated trim if Wednesday runs past 25 minutes." },
-      { name: "Plank hold", sets: "2 x 30 sec", note: "On the forearms with the hands open and relaxed — rest on the forearms, not the fingers, and do not make a fist. If the right hand complains at all, skip it and do an extra round of dead bug instead. Stop the moment your hips sag." },
+      { name: "Plank hold", sets: "2 x 30 sec", note: "Standalone. Stop the moment your hips sag rather than grinding out the clock." },
+      { name: "Prone T raise", sets: "2 x 10 reps", note: "Lie face down, forehead on a folded towel, arms out in a T with the thumbs up. Squeeze the shoulder blades together and lift the arms a few centimetres, hold 2 seconds, lower slowly. Small and controlled; skip it if the neck or back twinges." },
     ],
-    cooldown: "2 min — overhead tricep stretch (20 sec each arm), doorframe pec stretch on the forearms (20 sec each side), gentle upper-trap stretch (ear toward shoulder, no pulling)",
+    cooldown: "2 min — overhead tricep stretch (20 sec each arm), chest opener, doorframe pec stretch",
   },
   {
     label: "Thu", name: "Thursday", type: "Mobility + recovery", tag: "mobility",
     warmup: null,
-    note: "Same mobility routine as last week, with the hand-loaded parts still adjusted for the right thumb and finger: cat-cow is done seated with hands resting on the thighs, the 90/90 skips the hands-forward fold, and pigeon pose (which presses through the palms) is replaced by the figure-4 hip stretch lying on your back. Standing hamstring stretch is untouched, with the left hand on a chair.",
+    note: "Back to the usual mobility routine now that the hand is better: cat-cow on hands and knees, the 90/90 with the hands-forward fold, and pigeon pose in place of figure-4 (at 45 seconds while the hands get used to the load). Standing hamstring stretch is untouched, as always.",
     exercises: [
-      { name: "Standing hamstring stretch", sets: "2 x 45 sec each leg", note: "Unchanged, and the one that never moves. Foot forward on a low step or the floor, hinge from the hips with a flat back, left hand resting on a chair or counter if you need balance. No bouncing." },
-      { name: "Cat-cow", sets: "2 x 10 slow reps", note: "Seated version this week: sit tall on a chair with your hands resting on your thighs, not pressing. Inhale to arch and lift the chest, exhale to round the back. Full breath with every rep." },
-      { name: "90/90 hip stretch", sets: "2 x 45 sec each side", note: "Both knees at right angles. Sit tall and stay tall — skip the hands-forward fold this week since it needs the palms on the floor. If sitting upright is hard, put a cushion under your seat." },
-      { name: "Figure-4 hip stretch", sets: "2 x 60 sec each side", note: "Replaces pigeon pose this week, because pigeon presses through the hands. Lie on your back with both knees bent and feet on the floor, cross the right ankle over the left knee, then pull the left thigh toward you by wrapping the left hand behind the thigh (or just let gravity do it if the right hand cannot help). Repeat on the other side. No pinching in the knee." },
-      { name: "Overhead tricep stretch", sets: "1 x 30 sec each arm", note: "Reach one arm overhead, bend the elbow, and gently pull the elbow with the other hand. For the right arm use the left hand; for the left arm, just reach without pulling, or pull very gently with the right hand if it is comfortable." },
+      { name: "Standing hamstring stretch", sets: "2 x 45 sec each leg", note: "Unchanged, and the one that never moves. Foot forward on a low step or the floor, hinge from the hips with a flat back. No bouncing." },
+      { name: "Cat-cow", sets: "2 x 10 slow reps", note: "Back on hands and knees. Full breath with every rep — inhale into the arch, exhale into the round." },
+      { name: "90/90 hip stretch", sets: "2 x 45 sec each side", note: "Both knees at right angles, sit tall first, then walk the hands forward over the front shin. Stop where it is a stretch, not a pinch." },
+      { name: "Pigeon pose", sets: "2 x 45 sec each side", note: "Back at 45 seconds, since your hand is back in the load. Prop the hip on a cushion if the knee complains, and use fists or forearms down if the thumb or finger objects." },
+      { name: "Overhead tricep stretch", sets: "1 x 30 sec each arm", note: "Reach one arm overhead, bend the elbow, gently pull with the other hand." },
       { name: "Supine spinal twist", sets: "2 x 45 sec each side", note: "Let the knee drop completely and keep both shoulders on the floor." },
       { name: "Legs-up-the-wall", sets: "1 x 4 min", note: "Standard 4 min. Eyes closed, nothing else going on." },
     ],
@@ -409,26 +410,26 @@ const days = [
   },
   {
     label: "Fri", name: "Friday", type: "Full body strength", tag: "strength",
-    warmup: "3 min — slow walk, high knees x20, goblet squat hold (12 lb, 20 sec, relaxed grip), hip circles x10 each way",
-    warmupItems: ["Slow walk", "High knees", "Goblet squat hold", "Hip circles"],
-    note: "Hand rule for Friday: the right thumb and finger are hurt, so you can hold dumbbells with a relaxed grip, but nothing that presses through the hand or fingers — no push-ups. If the thumb or finger hurts on any set, use the left hand only or put the dumbbell down. Stop each set with about 2 reps still in the tank. Friday is back to two-hand dumbbells, same numbers as last Friday, one step below the usual reps while the hand heals. The close-grip push-up is replaced by a wall sit (hands free), and the row is supported with the forearm so no weight goes through the hand. Wall sit sits behind the RDL, which is the hinge, so the hamstrings and quads work in turn. If the thumb or finger gets worse, numbness or tingling appears, or the pain is not improving over a few days, please have a doctor look at it.",
+    warmup: "3 min — high knees x20, goblet squat hold (12 lb, 20 sec), wrist circles",
+    warmupItems: ["High knees", "Goblet squat hold", "Wrist circles"],
+    note: "Stop each set with about 2 reps still in the tank. Friday's new session from last week was never done, so nothing steps up this week: the numbers are the same as the edited week 35 plan. The close-grip push-up has not come back yet — wall sit stays in its place — and next week can bring it back if the hand is fine after Wednesday's knee push-ups. Wall sit sits behind the RDL, so the hamstrings and quads work in turn.",
     exercises: [
-      { name: "Romanian deadlift – 12 lb", sets: "3 x 7 reps", superset: "A", note: "Both hands, 12 lb dumbbell held along the front of the thighs with a relaxed grip. Hinge at the hips with a flat back, 4 seconds lowering and a 1-second pause at the bottom, then stand tall. Stop where you feel the hamstring stretch, not where the back rounds. If the right thumb or finger hurts, hold the dumbbell with the left hand only and keep the right hand resting on your hip." },
+      { name: "Romanian deadlift – 12 lb", sets: "3 x 7 reps", superset: "A", note: "Both hands, 12 lb dumbbell held along the front of the thighs. Hinge at the hips with a flat back, 4 seconds lowering and a 1-second pause at the bottom, then stand tall. Stop where you feel the hamstring stretch, not where the back rounds." },
       { name: "Wall sit", sets: "2 x 25 sec", superset: "A", note: "Replaces the close-grip push-up, which needs the palms. Back flat against a wall, feet about 60 cm out, slide down until the thighs are roughly parallel to the floor (higher is fine), arms crossed over your chest. Breathe and keep the neck relaxed. Stop with a few seconds left." },
-      { name: "Sumo squat – 12 lb", sets: "2 x 8 reps", superset: "B", note: "Dumbbell held at the chest with both hands, wide stance, toes turned out, 3 seconds lowering. Hold it by the head of the dumbbell rather than gripping a handle if that is easier on the thumb. Wide stance is adductor work on the strained tissue, so it stays at 2 rounds. If the right hand complains, go bodyweight with arms crossed." },
-      { name: "Supported one-arm row – 12 lb", sets: "2 x 10 each arm", superset: "B", note: "Both arms, one at a time. Rest the opposite forearm (not the hand or fingers) on a chair seat, flat back, 12 lb in the working hand, relaxed grip. Pull the elbow toward your hip and pause for a second. The forearm rest means no weight goes through the thumb or fingers; if the right thumb or finger still hurts holding the dumbbell, do the right arm with a lighter weight or skip it." },
-      { name: "Side plank (from knees)", sets: "2 x 20 sec each side", note: "On the forearm with the hand open and relaxed — rest on the forearm, not the palm. Knees bent, hips lifted in a straight line. If the right hand or wrist complains on the right side, skip that side and do two rounds on the left only, or an extra dead bug round instead." },
+      { name: "Sumo squat – 12 lb", sets: "2 x 8 reps", superset: "B", note: "12 lb at the chest, wide stance, toes turned out, 3 seconds lowering. Wide stance is adductor work on the strained tissue, so it stays at 2 rounds." },
+      { name: "Supported one-arm row – 12 lb", sets: "2 x 10 each arm", superset: "B", note: "One arm at a time. Rest the opposite forearm on a chair seat (or the hand on a sofa, if the hand feels fine), flat back, 12 lb in the working hand. Pull the elbow toward your hip and pause for a second." },
+      { name: "Side plank (from knees)", sets: "2 x 20 sec each side", note: "On the forearm, knees bent, hips lifted in a straight line. Stop when the hips sag." },
       { name: "Low-impact skaters (finisher)", sets: "60 sec continuous", note: "60 sec, same as Monday. Smooth and controlled, not a sprint." },
     ],
-    cooldown: "3 min — standing hamstring stretch (30 sec each leg, hand on a chair), overhead tricep stretch (20 sec each arm), figure-4 hip stretch lying on your back (45 sec each side)",
+    cooldown: "3 min — standing hamstring stretch (30 sec each leg), overhead tricep stretch (20 sec each arm), pigeon pose (45 sec each side)",
   },
   {
     label: "Sat", name: "Saturday", type: "Easy walk (optional)", tag: "rest", isRest: true,
-    note: "Easy walk, 30 to 40 minutes at a conversational pace, if the hand and legs feel good. Let the right hand hang relaxed. Two things worth noticing this week: how the right thumb and finger are doing day to day (better, same or worse — and what aggravates it), and the inner thigh after the lateral lunge and sumo squat.",
+    note: "Easy walk, 30 to 40 minutes at a conversational pace, if you feel like it. Worth noticing this week: how the right thumb and finger felt on the knee push-ups and the rows, and the inner thigh after the lateral lunge and sumo squat.",
   },
   {
     label: "Sun", name: "Sunday", type: "Rest", tag: "rest", isRest: true,
-    note: "Rest and meal prep. This week holds last week's hand-safe plan: Wednesday and Friday are unchanged, Monday gets its dumbbells back at the lighter week-34 numbers, and push-ups, hands-on-the-floor poses and band work stay out until the thumb and finger are healed. Worth reporting before next week: (1) whether last week and this week were actually trained; (2) how the right thumb and finger are — can they grip firmly, bear weight or press yet?; (3) how Monday felt with the dumbbells back; (4) how the inner thigh handled the lateral lunge and sumo squat; (5) whether each session fits inside 25 minutes.",
+    note: "Rest and meal prep. Week 36 is the first normal week after the hand injury: dumbbells are back on Monday, the knee push-up returns on Wednesday at 8 reps, and Thursday is back to the usual mobility. Friday keeps last week's plan because it was missed. Worth reporting before next week: (1) how the right thumb and finger handled the knee push-ups and dumbbells; (2) how Monday's goblet squat, hip thrust and split squat felt; (3) whether Friday got done this time; (4) how the inner thigh handled lateral lunge and sumo squat; (5) whether Wednesday and Friday fit inside 25 minutes.",
   }
 ];
 const tagStyles = {
@@ -542,8 +543,8 @@ export default function WorkoutSchedule() {
               <strong style={{ fontWeight: 500 }}>Cool-down:</strong> {d.cooldown}
             </div>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 10 }}>
-              <span style={{ fontSize: 12, color: "#6b7280" }}>{d.tag === "mobility" ? "~50-60 cal (recovery session)" : "~80-90 cal"}</span>
-              <span style={{ fontSize: 12, color: "#bbb" }}>~20-24 min total</span>
+              <span style={{ fontSize: 12, color: "#6b7280" }}>{d.tag === "mobility" ? "~50-60 cal (recovery session)" : "~90-100 cal"}</span>
+              <span style={{ fontSize: 12, color: "#bbb" }}>~22-25 min total</span>
             </div>
           </>
         )}

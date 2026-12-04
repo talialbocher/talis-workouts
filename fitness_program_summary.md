@@ -25,7 +25,7 @@
 
 ## File Deliverables
 
-36 interactive React (.jsx) artifacts were created: `week_one_workout.jsx` through `week_thirty_six_workout.jsx` (the gentle week 29 and week 30 generated earlier were deleted; the current week 29 is the one described below).
+37 interactive React (.jsx) artifacts were created: `week_one_workout.jsx` through `week_thirty_seven_workout.jsx` (the gentle week 29 and week 30 generated earlier were deleted; the current week 29 is the one described below).
 
 ⚠️ **Prescribed ≠ performed — but assume performed.** Weeks 19, 20, 21 and 22 were all generated and pushed but **never trained** (see weeks 21 and 23). **As of 2026-09-18 the standing rule is to assume an unreported week was trained** (preference #9). **Week 25 was confirmed trained on 2026-09-24** — the user reported a specific failure on its Wednesday (the overhead press's third round), which is direct evidence the session happened. That makes weeks 23 and 25 confirmed and week 24 assumed. Keep recording which weeks were *confirmed* versus *assumed*: this file is still a record of what was written, not of what was done, and a reported miss is what corrects a ramp.
 
@@ -593,6 +593,17 @@ The routine's original week 36 (hand-safe hold) was edited in place on request. 
 - **Tuesday:** swimming and cycling allowed again. Labels back to `~90-100 cal` / `~22-25 min`. No round bumps, no heavier weights, no band anchor needed.
 
 **Rule for week 37:** ask whether Friday was done this time and how the thumb and finger handled the knee push-up. If clean, push-up 3 x 9, close-grip push-up (or knee) returns to Friday in place of the wall sit at 3 x 6, and Monday steps toward week 20/30 numbers one change at a time. If sessions are being missed, shorten rather than progress.
+
+### Week 37 (Push-ups come further back — generated 2026-12-04)
+
+No report arrived on week 36, so per preference #9 it is **assumed trained** (Friday included — the week 35 Friday miss is not assumed to repeat). The hand was reported healed on 2026-11-30, so the injury gate is closed; how the thumb and finger *felt* on the knee push-ups is still unreported. Week 37 takes the push-up steps week 36's rule named and holds everything else:
+
+- **Wednesday:** knee push-up 3 x 8 → **3 x 9** (still in Superset B with the dead bug). Press 3 x 10, row 3 x 12, curl 2 x 12, tricep extension 2 x 12, plank 2 x 30, prone T raise 2 x 10 unchanged.
+- **Friday:** **close-grip push-up (or knee) returns at 3 x 6** in place of the wall sit, in Superset A with the RDL (a press paired with a hinge, consistent with preference #10). Note tells her to swap back to the wall sit if the thumb or finger complains. RDL 3 x 7, sumo 2 x 8, supported row 2 x 10/arm, side plank 2 x 20 unchanged.
+- **Monday holds** at week 36's numbers (goblet squat 3 x 8, hip thrust 3 x 10, split squat 2 x 8, lateral lunge 2 x 10, calf raise 2 x 10) — one change area at a time. Thursday unchanged (pigeon 45 sec).
+- Tidied stale hand-injury text on Tuesday (swimming allowed). No round bumps, adductors still gated, no heavier weights, no band anchor needed. Labels `~90-100 cal` / `~22-25 min`.
+
+**Rule for week 38:** ask whether week 36 and 37 were trained (Friday especially) and how the thumb and finger handled both push-ups. If clean, Monday takes its first step back toward week 31 (hip thrust 3 x 10 → 3 x 12 with the 4-sec lowering), knee push-up 3 x 10, close-grip stays at 3 x 6. Pigeon back to 60 sec is a free step. If sessions are being missed, shorten rather than progress.
 
 ## Open Threads / Next Steps for Week 28+
 

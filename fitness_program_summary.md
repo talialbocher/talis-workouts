@@ -25,7 +25,7 @@
 
 ## File Deliverables
 
-37 interactive React (.jsx) artifacts were created: `week_one_workout.jsx` through `week_thirty_seven_workout.jsx` (the gentle week 29 and week 30 generated earlier were deleted; the current week 29 is the one described below).
+38 interactive React (.jsx) artifacts were created: `week_one_workout.jsx` through `week_thirty_eight_workout.jsx` (the gentle week 29 and week 30 generated earlier were deleted; the current week 29 is the one described below).
 
 ⚠️ **Prescribed ≠ performed — but assume performed.** Weeks 19, 20, 21 and 22 were all generated and pushed but **never trained** (see weeks 21 and 23). **As of 2026-09-18 the standing rule is to assume an unreported week was trained** (preference #9). **Week 25 was confirmed trained on 2026-09-24** — the user reported a specific failure on its Wednesday (the overhead press's third round), which is direct evidence the session happened. That makes weeks 23 and 25 confirmed and week 24 assumed. Keep recording which weeks were *confirmed* versus *assumed*: this file is still a record of what was written, not of what was done, and a reported miss is what corrects a ramp.
 
@@ -604,6 +604,18 @@ No report arrived on week 36, so per preference #9 it is **assumed trained** (Fr
 - Tidied stale hand-injury text on Tuesday (swimming allowed). No round bumps, adductors still gated, no heavier weights, no band anchor needed. Labels `~90-100 cal` / `~22-25 min`.
 
 **Rule for week 38:** ask whether week 36 and 37 were trained (Friday especially) and how the thumb and finger handled both push-ups. If clean, Monday takes its first step back toward week 31 (hip thrust 3 x 10 → 3 x 12 with the 4-sec lowering), knee push-up 3 x 10, close-grip stays at 3 x 6. Pigeon back to 60 sec is a free step. If sessions are being missed, shorten rather than progress.
+
+### Week 38 (Three small steps — generated 2026-12-11)
+
+No report arrived on week 37 (or on week 36), so per preference #9 both are **assumed trained**, Friday included. How the thumb and finger felt on either push-up is still unreported. Week 38 takes exactly the steps week 37's rule named:
+
+- **Monday:** hip thrust 3 x 10 → **3 x 12 with a 4-sec lowering** (3-sec squeeze kept) — back to week 31's last-trained prescription. Goblet squat 3 x 8, split squat 2 x 8, lateral lunge 2 x 10, calf raise 2 x 10 unchanged.
+- **Wednesday:** knee push-up 3 x 9 → **3 x 10** (still Superset B with the dead bug). Everything else unchanged; note says stay at 9 if the thumb or finger ached.
+- **Thursday:** pigeon pose 45 → **60 sec** (the free step). Friday cooldown pigeon left at 45 sec for time.
+- **Friday holds:** close-grip push-up 3 x 6 (second week), RDL 3 x 7, sumo 2 x 8, supported row 2 x 10/arm, side plank 2 x 20.
+- No round bumps, adductors still gated, no heavier weights, no band anchor needed. Labels `~90-100 cal` / `~22-25 min`.
+
+**Rule for week 39:** ask whether weeks 36-38 were trained and how the thumb and finger handled both push-ups. If clean, take one step per area: knee push-up 3 x 11, close-grip 3 x 7, and on Monday the next step toward week 31 (split squat or lateral lunge back to 12/side only with a felt-fine inner-thigh report). Goblet squat 5-sec lowering and prone T raise to 12 remain parked candidates. If sessions are being missed, shorten rather than progress.
 
 ## Open Threads / Next Steps for Week 28+
 

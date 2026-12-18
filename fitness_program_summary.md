@@ -25,7 +25,7 @@
 
 ## File Deliverables
 
-38 interactive React (.jsx) artifacts were created: `week_one_workout.jsx` through `week_thirty_eight_workout.jsx` (the gentle week 29 and week 30 generated earlier were deleted; the current week 29 is the one described below).
+39 interactive React (.jsx) artifacts were created: `week_one_workout.jsx` through `week_thirty_nine_workout.jsx` (the gentle week 29 and week 30 generated earlier were deleted; the current week 29 is the one described below).
 
 ⚠️ **Prescribed ≠ performed — but assume performed.** Weeks 19, 20, 21 and 22 were all generated and pushed but **never trained** (see weeks 21 and 23). **As of 2026-09-18 the standing rule is to assume an unreported week was trained** (preference #9). **Week 25 was confirmed trained on 2026-09-24** — the user reported a specific failure on its Wednesday (the overhead press's third round), which is direct evidence the session happened. That makes weeks 23 and 25 confirmed and week 24 assumed. Keep recording which weeks were *confirmed* versus *assumed*: this file is still a record of what was written, not of what was done, and a reported miss is what corrects a ramp.
 
@@ -618,6 +618,17 @@ No report arrived on week 37 (or on week 36), so per preference #9 both are **as
 **Report on week 37 (received 2026-12-10, user's own words via Claude):** on week 37's Wednesday she did the **last round of the alternating bicep curl and the overhead tricep extension with 12 lb instead of 8 lb**. This confirms week 37's Wednesday was trained. Week 38 was generated before this report reached the program, so it still lists both at 8 lb (2 x 12). Nothing was said about how the 12 lb felt or about the thumb and finger. Apply when building week 39: treat this as a confirmed step, not a guess. Note preference #8 (load jumps on curl and press failed in the past, technique first), so a cautious option is the first round at 8 lb and the second at 12 lb, or both rounds at 12 lb with fewer reps. Keep it visible in the Wednesday note that the 12 lb last round was her own move in week 37.
 
 **Rule for week 39:** ask whether weeks 36-38 were trained and how the thumb and finger handled both push-ups. If clean, take one step per area: knee push-up 3 x 11, close-grip 3 x 7, and on Monday the next step toward week 31 (split squat or lateral lunge back to 12/side only with a felt-fine inner-thigh report). Goblet squat 5-sec lowering and prone T raise to 12 remain parked candidates. If sessions are being missed, shorten rather than progress.
+
+### Week 39 (Two push-up steps, 12 lb second round made official — generated 2026-12-18)
+
+No report arrived on week 38, so per preference #9 it is **assumed trained**, Friday included. Week 37's Wednesday is **confirmed** trained (the 12 lb report). How the thumb and finger felt on either push-up, and the inner-thigh felt-fine report, are still unreported. Week 39 takes the steps week 38's rule named:
+
+- **Wednesday:** knee push-up 3 x 10 → **3 x 11** (still Superset B with the dead bug). **Alternating bicep curl and overhead tricep extension: round 1 at 8 lb, round 2 at 12 lb**, both still 2 x 12. This is the cautious option from the week 37 report: it makes her own move part of the plan rather than adding a new load. Notes say to stop at 8-10 reps or finish with 8 lb if the 12 lb round loses tempo or form (preference #8). The Wednesday note says the 12 lb round was her own week 37 move. Exercise names changed to "… – 8 lb, then 12 lb", with ILLUS/VIDEO aliases added.
+- **Friday:** close-grip push-up 3 x 6 → **3 x 7**. RDL 3 x 7, sumo 2 x 8, supported row 2 x 10/arm, side plank 2 x 20 unchanged.
+- **Monday holds** at week 38's numbers (goblet squat 3 x 8, hip thrust 3 x 12 with a 4-sec lowering, split squat 2 x 8, lateral lunge 2 x 10, calf raise 2 x 10). The only Monday number below week 31 is the lateral lunge (10 vs 12), and that is adductor-gated. **Thursday holds** (pigeon 60 sec).
+- No round bumps, adductors still gated, no heavier weights beyond the 12 lb she already uses, no band anchor needed. Labels `~90-100 cal` / `~22-25 min`.
+
+**Rule for week 40:** ask whether week 38 and 39 were trained, how the 12 lb round felt on the curl and tricep extension, and how the thumb and finger handled the push-ups. If clean, knee push-up 3 x 12 (back to the pre-injury level), close-grip 3 x 8. If the 12 lb round failed, return those to 8 lb with the tempo kept. Parked candidates for a quiet area: goblet squat 5-sec lowering, prone T raise to 12. The lateral lunge back to 12/side needs a felt-fine inner-thigh report. If sessions are being missed, shorten rather than progress.
 
 ## Open Threads / Next Steps for Week 28+
 

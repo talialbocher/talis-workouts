@@ -615,6 +615,8 @@ No report arrived on week 37 (or on week 36), so per preference #9 both are **as
 - **Friday holds:** close-grip push-up 3 x 6 (second week), RDL 3 x 7, sumo 2 x 8, supported row 2 x 10/arm, side plank 2 x 20.
 - No round bumps, adductors still gated, no heavier weights, no band anchor needed. Labels `~90-100 cal` / `~22-25 min`.
 
+**Report on week 37 (received 2026-12-10, user's own words via Claude):** on week 37's Wednesday she did the **last round of the alternating bicep curl and the overhead tricep extension with 12 lb instead of 8 lb**. This confirms week 37's Wednesday was trained. Week 38 was generated before this report reached the program, so it still lists both at 8 lb (2 x 12). Nothing was said about how the 12 lb felt or about the thumb and finger. Apply when building week 39: treat this as a confirmed step, not a guess. Note preference #8 (load jumps on curl and press failed in the past, technique first), so a cautious option is the first round at 8 lb and the second at 12 lb, or both rounds at 12 lb with fewer reps. Keep it visible in the Wednesday note that the 12 lb last round was her own move in week 37.
+
 **Rule for week 39:** ask whether weeks 36-38 were trained and how the thumb and finger handled both push-ups. If clean, take one step per area: knee push-up 3 x 11, close-grip 3 x 7, and on Monday the next step toward week 31 (split squat or lateral lunge back to 12/side only with a felt-fine inner-thigh report). Goblet squat 5-sec lowering and prone T raise to 12 remain parked candidates. If sessions are being missed, shorten rather than progress.
 
 ## Open Threads / Next Steps for Week 28+
